@@ -1,7 +1,4 @@
-// Your project must contain an AppConfig.h file with your project-specific settings in it,
-// and your header search path must make it accessible to the module's files.
-
-//#include "AppConfig.h"
+// SFZero module - modified to work without AppConfig.h for CMake builds
 #include "SFZero.h"
 #include "sfzero/RIFF.cpp" 
 #include "sfzero/SF2.cpp" 

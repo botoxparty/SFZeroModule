@@ -7,7 +7,8 @@
 #ifndef SFZCOMMON_H_INCLUDED
 #define SFZCOMMON_H_INCLUDED
 
-#include "AppConfig.h"
+// AppConfig.h not needed when using CMake with JUCE
+// #include "AppConfig.h"
 
 #include <juce_audio_basics/juce_audio_basics.h>
 #include <juce_audio_formats/juce_audio_formats.h>
